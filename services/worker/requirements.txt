@@ -1,6 +1,5 @@
 # Deliberately haunted demo for Graveyard. Pinned on purpose; never install this.
 appdirs==1.4.4
-argparse==1.4.0
 attrs==26.1.0
 eventlet==0.41.3
 flask==3.1.3
